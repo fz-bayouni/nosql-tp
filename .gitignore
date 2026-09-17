@@ -1,0 +1,20 @@
+# Caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environnement local
+.env
+.venv/
+venv/
+*.log
+*.tmp
+
+# Fichiers de l'éditeur
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
